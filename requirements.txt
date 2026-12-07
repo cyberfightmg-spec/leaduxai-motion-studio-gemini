@@ -1,0 +1,16 @@
+# Core audio synthesis, signal processing & image processing
+numpy>=1.26.0
+scipy>=1.11.0
+Pillow>=10.0.0
+requests>=2.31.0
+
+# Speech-to-text word alignment & fallback TTS
+faster-whisper>=1.0.0
+edge-tts>=6.1.0
+
+# Optional background removal / cutout extraction
+rembg>=2.0.50
+onnxruntime>=1.17.0
+
+# Testing
+pytest>=8.0.0

@@ -1,0 +1,53 @@
+# Environment & Secrets (NEVER commit real .env files!)
+.env
+.env.*
+!.env.example
+
+# Personal Author Profile & Private References
+config/avatar_profile.json
+assets/
+assets_raw/
+input/
+
+# Python Environments & Caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node & Remotion Build Artifacts
+node_modules/
+remotion/node_modules/
+remotion/build/
+remotion/build-*/
+remotion/dist/
+.remotion/
+
+# Generated Media, Deliverables & QA Artifacts
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mp3
+*.wav
+*.aiff
+*.flac
+deliverables/
+dist/
+output/
+projects/
+cache/
+backups/
+qa/
+remotion/public/assets/
+remotion/public/audio/
+remotion/public/avatar_runs/
+!remotion/public/.gitkeep
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

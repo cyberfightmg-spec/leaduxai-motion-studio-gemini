@@ -1,0 +1,84 @@
+{
+  "profile_id": "author",
+  "display_name": "Your Name (Studio Host)",
+  "version": "1.0.0",
+  "identity": {
+    "age_approx": 35,
+    "face_shape": "natural editorial studio portrait, confident direct gaze",
+    "beard": "clean groomed beard or clean-shaven per reference photo",
+    "hair": "consistent with reference photo",
+    "hair_color": "consistent with reference photo",
+    "body_proportions": "waist-up framing for talking scenes",
+    "wardrobe": {
+      "primary": "tailored dark navy suit jacket, crisp white dress shirt",
+      "allowed_casual": "smart-casual dark jacket over plain t-shirt (only when explicitly requested by template)"
+    },
+    "allowed_angles": [
+      "front_straight",
+      "slight_three_quarter_left",
+      "slight_three_quarter_right"
+    ],
+    "lighting": "soft warm-neutral studio key light, clean fill, subtle rim highlight",
+    "color_style": "editorial natural skin tones, no heavy neon tint on face",
+    "preferred_motion": "calm, measured hand gestures, natural head nods on emphasis, restrained eye contact"
+  },
+  "references": {
+    "primary_photo": "assets/avatar_studio_refs/author_primary.jpg",
+    "studio_portraits": {
+      "wide": "assets/avatar_studio_refs/author_wide.jpg",
+      "medium": "assets/avatar_studio_refs/author_medium.jpg",
+      "closeup": "assets/avatar_studio_refs/author_closeup.jpg"
+    },
+    "white_bg_reference": "remotion/public/assets/author_face_reference.png",
+    "local_author_video": "input/author_reference.mov",
+    "realistic_stickers": {
+      "architect": "remotion/public/assets/realistic/architect.png",
+      "doubt": "remotion/public/assets/realistic/doubt.png",
+      "listen": "remotion/public/assets/realistic/listen.png",
+      "multiplier": "remotion/public/assets/realistic/multiplier.png",
+      "shock": "remotion/public/assets/realistic/shock.png",
+      "cta": "remotion/public/assets/realistic/cta.png"
+    },
+    "locked_talking_pairs": {
+      "explain": {
+        "closed": "remotion/public/assets/realistic/locked/explain_closed.png",
+        "open": "remotion/public/assets/realistic/locked/explain_open.png"
+      },
+      "listen": {
+        "closed": "remotion/public/assets/realistic/locked/listen_closed.png",
+        "open": "remotion/public/assets/realistic/locked/listen_open.png"
+      },
+      "tense": {
+        "closed": "remotion/public/assets/realistic/locked/tense_closed.png",
+        "open": "remotion/public/assets/realistic/locked/tense_open.png"
+      },
+      "shock": {
+        "closed": "remotion/public/assets/realistic/locked/shock_closed.png",
+        "open": "remotion/public/assets/realistic/locked/shock_open.png"
+      },
+      "confident": {
+        "closed": "remotion/public/assets/realistic/locked/confident_closed.png",
+        "open": "remotion/public/assets/realistic/locked/confident_open.png"
+      },
+      "cta": {
+        "closed": "remotion/public/assets/realistic/locked/cta_closed.png",
+        "open": "remotion/public/assets/realistic/locked/cta_open.png"
+      }
+    }
+  },
+  "voice": {
+    "provider": "fish_audio",
+    "reference_id": "YOUR_FISH_AUDIO_VOICE_ID",
+    "model": "s2.1-pro-free",
+    "speed": 1.04,
+    "target_lufs": -17.0,
+    "fallback_provider": "edge_tts",
+    "fallback_voice": "ru-RU-DmitryNeural"
+  },
+  "consistency_rules": {
+    "preserve_identity_across_scenes": true,
+    "forbid_random_wardrobe_changes": true,
+    "match_sticker_and_avatar_likeness": true,
+    "require_explicit_consent_for_external_upload": true
+  }
+}
